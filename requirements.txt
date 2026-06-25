@@ -1,0 +1,9 @@
+# ── Required for content rules (Rules 22-32) ──────────────────────────────────
+requests>=2.31.0          # Fetch web pages & follow redirects
+beautifulsoup4>=4.12.0    # Parse HTML for form/script/iframe analysis
+
+# ── Required for domain/DNS rules (Rules 15-18) ───────────────────────────────
+python-whois>=0.9.4       # Domain age & WHOIS data lookup
+
+# ── Development ───────────────────────────────────────────────────────────────
+pytest>=7.4.0             # Test runner
